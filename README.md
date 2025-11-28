@@ -23,7 +23,9 @@ To install Event Stash, follow these steps:
 To use Event Stash, simply navigate to the hosted website at [https://eventstash.netlify.app/](https://eventstash.netlify.app/) and create an account. From there, you can create, organize, and manage your events with ease.
 
 ## Screen Shots
-![EventStash_Homepage](assets/EventStash-Homepage.png)
+![EventStash_Homepage]
+<img width="2644" height="1406" alt="image" src="https://github.com/user-attachments/assets/9599e875-2087-4ecd-8052-a2092a75aa5f" />
+
 
 ## Contributing
 
